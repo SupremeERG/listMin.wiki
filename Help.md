@@ -8,6 +8,7 @@ This script requires python 3.
 
 * `include`: This will only include strings that match your regex
 * `exclude`: This will only include strings that don't match your regex
+* `cut`: This will cut the matched regex string from your wordlist ```Example: the regex "[0-9]" will turn "password1" into "password"```
 
 ***
 
@@ -15,5 +16,9 @@ This script requires python 3.
 **If you specify this option, you don't need the `-r` option**
 
 **Description**: This will make `listMin` read regex patterns separated by line from a file
+
+***
+
+### `-s` `--saveorder`: Keeps the outputted wordlist in the same order as the input wordlist
 
 ***
