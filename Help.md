@@ -7,7 +7,7 @@ This script requires python 3.
 **Choices**
 
 * `include`: This will only include strings that match your regex
-* `exclude`: This will only include strings that don't match your regex
+* `exclude`: This will exclude any string that matches your regex
 * `cut`: This will cut the matched regex string from your wordlist ```Example: the regex "[0-9]" will turn "password1" into "password"```
 
 ***
