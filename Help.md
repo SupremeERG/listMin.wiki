@@ -22,3 +22,7 @@ This script requires python 3.
 ### `-s` `--saveorder`: Keeps the outputted wordlist in the same order as the input wordlist
 
 ***
+
+### `-l` `--lowercase`: Converts every line of the wordlist to lowercase
+
+***
